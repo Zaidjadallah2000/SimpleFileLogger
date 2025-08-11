@@ -1,0 +1,1 @@
+07/08/2025 17:49:04 - Error: The filename, directory name, or volume label syntax is incorrect. : 'C:\Users\user\source\repos\SimpleFileLogger\SimpleFileLogger\log<>ger.txt' 
